@@ -97,7 +97,7 @@ coupon screenshot ──► coupon-reader agent ──► lapp.csv (odds + publi
 Requirements: Python 3.10+ and [Claude Code](https://claude.com/claude-code).
 
 ```sh
-git clone https://github.com/<you>/stryktips-blueprint
+git clone https://github.com/Marblo00/stryktips-blueprint
 cd stryktips-blueprint
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 claude
