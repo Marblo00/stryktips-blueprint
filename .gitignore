@@ -1,0 +1,18 @@
+# your own coupons, tickets and logs
+tickets/
+inbox/*
+!inbox/.gitkeep
+results_inbox/*
+!results_inbox/.gitkeep
+out/
+input.csv
+*.private.*
+
+# python / os
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# local Claude Code settings
+.claude/settings.local.json

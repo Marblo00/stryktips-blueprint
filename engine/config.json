@@ -1,0 +1,83 @@
+{
+  "_kommentar": "Alla belopp i kr. 1 rad = 1 kr. Ändra här och kör ./run.sh igen.",
+  "budget": 400,
+  "budget_slack": 0.08,
+  "budget_min_share": 0.75,
+  "turnover_now": 30606939,
+  "turnover_now_clock": 15.13,
+  "turnover_final_override": null,
+  "_turnover_curve_kommentar": "Antagen andel av slutomsättningen som är inne vid klockslag (h). GISSNING, ej verifierad mot historik.",
+  "turnover_curve": [
+    [
+      8.0,
+      0.1
+    ],
+    [
+      10.0,
+      0.18
+    ],
+    [
+      11.0,
+      0.22
+    ],
+    [
+      12.0,
+      0.28
+    ],
+    [
+      13.0,
+      0.36
+    ],
+    [
+      14.0,
+      0.48
+    ],
+    [
+      15.0,
+      0.68
+    ],
+    [
+      15.5,
+      0.84
+    ],
+    [
+      15.98,
+      1.0
+    ]
+  ],
+  "payout_share": 0.65,
+  "group_shares": {
+    "13": 0.4,
+    "12": 0.15,
+    "11": 0.12,
+    "10": 0.25
+  },
+  "_group_shares_kommentar": "Andel av återbetalningen (65 %) per vinstgrupp. 13 rätt: 0,40 × 0,65 = 26 % av omsättningen, används för både Stryktipset och Europatipset (tredjepartskällor, 2026-11-08). OSÄKER: 12 rätt för Europatipset (källor uppger 0,15 eller 0,23). Kontrollera mot Svenska Spels spelregler. 0,15 gäller Stryktipset.",
+  "min_payout": 15,
+  "jackpot": 34000000,
+  "_jackpot_mode_kommentar": "'total' = 34 Mkr är hela 13-rättspotten (antagande). 'extra' = 34 Mkr läggs ovanpå 40% x 65% x omsättning.",
+  "jackpot_mode": "total",
+  "devig": "shin",
+  "corr_kappa": 0.3,
+  "corr_kappa_grid": [
+    0.0,
+    0.15,
+    0.3,
+    0.5,
+    0.8
+  ],
+  "n_sims": 200000,
+  "seed": 20261031,
+  "streck_shift_pp": 5,
+  "streck_random_scenarios": 12,
+  "r_frame_budgets": [
+    900,
+    1300,
+    1900,
+    2700
+  ],
+  "corr_mix_w": 0.5,
+  "_corr_kommentar": "Andel corr_mix_w av folket spelar 'favoritlinjen': odds för favoriten x(1+kappa). Resten kompenserar så att streck bevaras. kappa=0 => oberoende Poisson.",
+  "manual_tolerance": 0.05,
+  "_manual_kommentar": "Rekommendera handifyllbart M-system om dess EV/kr är högst så här mycket (relativt) sämre än bästa filsystem."
+}
